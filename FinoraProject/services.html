@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finora Bank - Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="assets/finora_logo.svg" alt="Finora Bank Logo">
+        <span>Finora Bank</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Savings Account</h3>
+        <p>Open a savings account with competitive interest rates and easy online access.</p>
+        <div class="service-desc">
+          <ul>
+            <li>Interest Rate: 3.5% p.a.</li>
+            <li>Minimum Balance: ₹1,000</li>
+            <li>Online Banking & Mobile App</li>
+          </ul>
+        </div>
+      </div>
+      <div class="service-card">
+        <h3>Current Account</h3>
+        <p>Ideal for businesses with unlimited transactions and zero maintenance fees.</p>
+        <div class="service-desc">
+          <ul>
+            <li>No Minimum Balance</li>
+            <li>Free Cheque Book</li>
+            <li>Business Loan Facilities</li>
+          </ul>
+        </div>
+      </div>
+      <div class="service-card">
+        <h3>Home Loan</h3>
+        <p>Achieve your dream home with flexible tenure and low interest rates.</p>
+        <div class="service-desc">
+          <ul>
+            <li>Interest Rate: 8.5% p.a.</li>
+            <li>Tenure: Up to 30 years</li>
+            <li>Quick Approval Process</li>
+          </ul>
+        </div>
+      </div>
+      <div class="service-card">
+        <h3>Personal Loan</h3>
+        <p>Instant loans for personal expenses with minimal documentation.</p>
+        <div class="service-desc">
+          <ul>
+            <li>Interest Rate: 10.5% p.a.</li>
+            <li>Loan Amount: Up to ₹5 Lakhs</li>
+            <li>Repayment: Flexible EMI Options</li>
+          </ul>
+        </div>
+      </div>
+      <div class="service-card">
+        <h3>Education Loan</h3>
+        <p>Finance your education with loans covering tuition and living expenses.</p>
+        <div class="service-desc">
+          <ul>
+            <li>Interest Rate: 9.2% p.a.</li>
+            <li>Covers Tuition & Books</li>
+            <li>Moratorium Period Available</li>
+          </ul>
+        </div>
+      </div>
+      <div class="service-card">
+        <h3>Investment Options</h3>
+        <p>Grow your wealth with our range of investment products.</p>
+        <div class="service-desc">
+          <ul>
+            <li>Fixed Deposits</li>
+            <li>Mutual Funds</li>
+            <li>Insurance Plans</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sia Chatbot Icon -->
+  <div id="sia-icon" class="sia-icon">
+    <img src="assets/sia.svg" alt="Sia AI Assistant">
+  </div>
+
+  <!-- Chat Modal -->
+  <div id="chat-modal" class="chat-modal hidden">
+    <div class="chat-header">
+      <span>Chat with Sia</span>
+      <button id="close-chat">&times;</button>
+    </div>
+    <div id="chat-messages" class="chat-messages"></div>
+    <div class="chat-input">
+      <input type="text" id="user-message" placeholder="Type your message...">
+      <button id="send-message">Send</button>
+    </div>
+  </div>
+
+  <!-- Balance Check Modal -->
+  <div id="balance-modal" class="chat-modal hidden">
+    <div class="chat-header">
+      <span>Check Your Balance</span>
+      <button id="close-balance">&times;</button>
+    </div>
+    <div class="balance-content">
+      <form id="balance-form">
+        <label for="account-number">Account Number:</label>
+        <input type="text" id="account-number" placeholder="Enter your account number" required>
+        <button type="submit" class="btn-primary">Check Balance</button>
+      </form>
+      <div id="balance-result" class="hidden">
+        <p>Your account balance is: <span id="balance-amount"></span></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

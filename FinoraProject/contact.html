@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finora Bank - Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="assets/finora_logo.svg" alt="Finora Bank Logo">
+        <span>Finora Bank</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>We'd love to hear from you! Reach out to us through any of the following ways:</p>
+    <div class="contact-info">
+      <div class="contact-item">
+        <h3>Phone</h3>
+        <p>1-800-FINORA</p>
+      </div>
+      <div class="contact-item">
+        <h3>Email</h3>
+        <p>support@finorabank.com</p>
+      </div>
+      <div class="contact-item">
+        <h3>Address</h3>
+        <p>123 Banking Street, Finance City, FC 12345</p>
+      </div>
+      <div class="contact-item">
+        <h3>Business Hours</h3>
+        <p>Mon-Fri: 9 AM - 4 PM<br>Sat: 9 AM - 1 PM<br>Sun: Closed</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Sia Chatbot Icon -->
+  <div id="sia-icon" class="sia-icon">
+    <img src="assets/sia.svg" alt="Sia AI Assistant">
+  </div>
+
+  <!-- Chat Modal -->
+  <div id="chat-modal" class="chat-modal hidden">
+    <div class="chat-header">
+      <span>Chat with Sia</span>
+      <button id="close-chat">&times;</button>
+    </div>
+    <div id="chat-messages" class="chat-messages"></div>
+    <div class="chat-input">
+      <input type="text" id="user-message" placeholder="Type your message...">
+      <button id="send-message">Send</button>
+    </div>
+  </div>
+
+  <!-- Balance Check Modal -->
+  <div id="balance-modal" class="chat-modal hidden">
+    <div class="chat-header">
+      <span>Check Your Balance</span>
+      <button id="close-balance">&times;</button>
+    </div>
+    <div class="balance-content">
+      <form id="balance-form">
+        <label for="account-number">Account Number:</label>
+        <input type="text" id="account-number" placeholder="Enter your account number" required>
+        <button type="submit" class="btn-primary">Check Balance</button>
+      </form>
+      <div id="balance-result" class="hidden">
+        <p>Your account balance is: <span id="balance-amount"></span></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
